@@ -4,7 +4,7 @@
 #
 Pod::Spec.new do |s|
   s.name             = 'ada'
-  s.version          = '0.0.1'
+  s.version          = '1.6.0'
   s.summary          = 'Flutter wrapper for AdaSDK'
   s.description      = 'Flutter plugin bridging AdaSDK APIs'
   s.homepage         = 'http://example.com'
