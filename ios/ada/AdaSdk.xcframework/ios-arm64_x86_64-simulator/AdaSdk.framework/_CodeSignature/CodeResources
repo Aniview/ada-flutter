@@ -10,7 +10,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		GQMwkXQ9KJADOsgc/KNHnGwySk4=
+		LqkA5CRI75KXjQv1lRu8mPuBeqY=
 		</data>
 		<key>Modules/AdaSdk.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -18,7 +18,7 @@
 		</data>
 		<key>Modules/AdaSdk.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		Au0VsV5C9nP2d7ZNfXiSbHMmGvc=
+		Zf5xNeKRMLB2G6sHEaX1Lnkc89g=
 		</data>
 		<key>Modules/AdaSdk.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -26,11 +26,11 @@
 		</data>
 		<key>Modules/AdaSdk.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		Au0VsV5C9nP2d7ZNfXiSbHMmGvc=
+		Zf5xNeKRMLB2G6sHEaX1Lnkc89g=
 		</data>
 		<key>Modules/AdaSdk.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		uISxEAaPC0z6b3arcQM7RHqIiPI=
+		0vPJ6hLR8pSBEHiTjEW0mshtoDQ=
 		</data>
 		<key>Modules/AdaSdk.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -38,7 +38,7 @@
 		</data>
 		<key>Modules/AdaSdk.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		PpTWfR/QqKLaXueJboe2eFRwgNc=
+		TRLy/zDiWdZ+PPXj8LoIjy+R1+o=
 		</data>
 		<key>Modules/AdaSdk.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -46,11 +46,11 @@
 		</data>
 		<key>Modules/AdaSdk.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		PpTWfR/QqKLaXueJboe2eFRwgNc=
+		TRLy/zDiWdZ+PPXj8LoIjy+R1+o=
 		</data>
 		<key>Modules/AdaSdk.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		H9jxlhi+CF1Nfd59DvIUoChkM+c=
+		cD50KK7nmwAMFCPfmVoXSUP3uVI=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -77,7 +77,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			RN94McAKq0T/0qeBlu1biyxrqqqPGbYPEI51vrgoR+w=
+			NCoqZ9LAKlMV+FmiZeGk/v2qgWp3yoiEO5WfXu6Saec=
 			</data>
 		</dict>
 		<key>Modules/AdaSdk.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
@@ -91,14 +91,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			RN94McAKq0T/0qeBlu1biyxrqqqPGbYPEI51vrgoR+w=
+			NCoqZ9LAKlMV+FmiZeGk/v2qgWp3yoiEO5WfXu6Saec=
 			</data>
 		</dict>
 		<key>Modules/AdaSdk.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jGSwj5lVwcTMDQqrVqX4OoC+pAVEAeRSMhDWRY/N1fc=
+			yHPyvXcd+yj9zAh7rhp8XOUzinz4PJxtyh8IITSLxl8=
 			</data>
 		</dict>
 		<key>Modules/AdaSdk.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
@@ -112,7 +112,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			YQL6msLbNful0++JS9XpVguUcfcKTiGEeWU4N/1nP5k=
+			LaHD8R6NjioqzAImnnxb43/Xio1q9Q9e1W6Xx3Ur9XI=
 			</data>
 		</dict>
 		<key>Modules/AdaSdk.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
@@ -126,14 +126,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			YQL6msLbNful0++JS9XpVguUcfcKTiGEeWU4N/1nP5k=
+			LaHD8R6NjioqzAImnnxb43/Xio1q9Q9e1W6Xx3Ur9XI=
 			</data>
 		</dict>
 		<key>Modules/AdaSdk.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			NJlrHLFhL9PuYsp9gJhbQbDc797iRU8FWMRlqLq7EsM=
+			pLLJj/ZeBcMaadyvkKTTjvzZnX3NXvDWTC13yUjcXK4=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
