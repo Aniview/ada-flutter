@@ -3,7 +3,15 @@ version = "1.0-SNAPSHOT"
 
 plugins {
     id("com.android.library")
-    id("kotlin-android")
+}
+
+// AGP 9+ provides built-in Kotlin plugin unless the host app opts out with android.builtInKotlin=false,
+// and applying kotlin-android on top of built-in Kotlin fails the build.
+val isBuiltInKotlinEnabled = androidComponents.pluginVersion.major >= 9 &&
+    providers.gradleProperty("android.builtInKotlin").orNull?.toBoolean() != false
+
+if (!isBuiltInKotlinEnabled) {
+    apply(plugin = "org.jetbrains.kotlin.android")
 }
 
 android {
@@ -14,19 +22,6 @@ android {
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
-    }
-
-    kotlinOptions {
-        jvmTarget = JavaVersion.VERSION_17.toString()
-    }
-
-    sourceSets {
-        getByName("main") {
-            java.srcDirs("src/main/kotlin")
-        }
-        getByName("test") {
-            java.srcDirs("src/test/kotlin")
-        }
     }
 
     defaultConfig {
@@ -47,6 +42,13 @@ android {
                 }
             }
         }
+    }
+}
+
+// same problem as with Kotlin plugin if we want to support AGP8 and AGP9
+tasks.withType<org.jetbrains.kotlin.gradle.tasks.KotlinCompile>().configureEach {
+    compilerOptions {
+        jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17)
     }
 }
 
