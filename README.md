@@ -91,16 +91,3 @@ dependencyResolutionManagement {
     }
 }
 ```
-
-#### AGP 9
-
-With Android Gradle Plugin 9+ and its built-in Kotlin, Flutter requires Kotlin Gradle Plugin 2.2.20 or newer.
-If the build fails with "Your project's Kotlin version (2.2.10) is lower than Flutter's minimum supported version",
-declare a newer KGP in the `plugins` block of `settings.gradle.kts`:
-
-```kotlin
-plugins {
-    id("com.android.application") version "9.x.x" apply false
-    id("org.jetbrains.kotlin.android") version "2.2.21" apply false
-}
-```

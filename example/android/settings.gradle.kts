@@ -21,8 +21,8 @@ pluginManagement {
 plugins {
     id("dev.flutter.flutter-plugin-loader") version "1.0.0"
     id("com.android.application") version "9.3.1" apply false
-    // AGP 9 built-in Kotlin defaults to KGP 2.2.10; Flutter requires 2.2.20+
-    id("org.jetbrains.kotlin.android") version "2.2.21" apply false
+    // AGP 9 built-in Kotlin defaults to KGP 2.2.10; Flutter requires 2.2.20+ (warns below 2.3.20)
+    id("org.jetbrains.kotlin.android") version "2.3.20" apply false
 }
 
 dependencyResolutionManagement {
