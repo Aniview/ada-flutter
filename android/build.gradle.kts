@@ -53,5 +53,5 @@ tasks.withType<org.jetbrains.kotlin.gradle.tasks.KotlinCompile>().configureEach 
 }
 
 dependencies {
-    implementation("com.adservrs:ada:1.5.1")
+    implementation("com.adservrs:ada:1.8.0")
 }
