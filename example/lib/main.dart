@@ -1,13 +1,14 @@
 import 'dart:async';
+
+import 'package:ada/ada.dart';
 import 'package:ada/ada_config.dart';
 import 'package:ada/ada_view.dart';
+import 'package:ada_example/profiles.dart';
 import 'package:flutter/material.dart';
-import 'profiles.dart';
-import 'package:ada/ada.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
-    await Ada.initialize(iosStoreUrl: "https://apps.apple.com/us/app/demo-app/id9999999");
+  await Ada.initialize(iosStoreUrl: "https://apps.apple.com/us/app/demo-app/id9999999");
   runApp(const MyApp());
 }
 
@@ -19,11 +20,11 @@ class MyApp extends StatefulWidget {
 }
 
 class _MyAppState extends State<MyApp> {
-  Profile _selectedProfile = Profile.profileA;
-
   late AdaViewController _controller;
   StreamSubscription? _eventSubscription;
-  String _lastEvent = 'No events yet';
+
+  var _selectedProfile = Profile.profileA;
+  var _lastEvent = 'No events yet';
 
   @override
   void initState() {
@@ -77,7 +78,6 @@ class _MyAppState extends State<MyApp> {
           backgroundColor: Colors.white,
           elevation: 0,
           title: Text(_selectedProfile.title),
-
           actions: [
             Padding(
               padding: const EdgeInsets.only(right: 16),
@@ -154,8 +154,8 @@ class _MyAppState extends State<MyApp> {
               const SizedBox(height: 24),
 
               ///
-              /// AdaView 
-              /// 
+              /// AdaView
+              ///
               Expanded(
                 child: Center(
                   child: AdaView(
