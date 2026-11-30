@@ -2,12 +2,20 @@
 
 A Flutter plugin for using the native Ada SDK.
 
+> [!IMPORTANT]
+> **Google Mobile Ads SDK 12+ required on iOS.**
+> Ada iOS SDK 1.5.0+ supports Google Mobile Ads SDK **12.x and 13.x**.
+> Swift Package Manager resolves it in the range **`12.0.0 ..< 14.0.0`**.
+> If your app pins Google Mobile Ads to 11.x or 14+, SPM can't resolve
+> the dependencies: update your GMA requirement to this range.
+
 ## Requirements
 
 | Platform | Minimum version       |
 |----------|-----------------------|
 | Android  | API 24 (Android 7.0)  |
 | iOS      | 15.0                  |
+| Google Mobile Ads SDK (iOS) | 12.0.0 (12.x-13.x) |
 | Flutter  | 3.24.0                |
 | Dart     | 3.3.0                 |
 

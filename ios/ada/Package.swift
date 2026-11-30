@@ -11,7 +11,7 @@ let package = Package(
     ],
     dependencies: [
         .package(name: "FlutterFramework", path: "../FlutterFramework"),
-        .package(url: "https://github.com/Aniview/ada-sdk-ios-spm.git", from: "1.4.0"),
+        .package(url: "https://github.com/Aniview/ada-sdk-ios-spm.git", from: "1.5.0"),
     ],
     targets: [
         .target(
