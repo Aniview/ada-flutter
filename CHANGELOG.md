@@ -2,7 +2,6 @@
 
 * iOS: Ada iOS SDK 1.5.0 - supports Google Mobile Ads SDK 12.x and 13.x (minimum 12.0.0)
 * Android: com.adservrs:ada 1.8.0
-* Android: AGP 9 support
 
 ## 1.5.0
 
